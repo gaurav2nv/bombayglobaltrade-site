@@ -223,10 +223,7 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
   <div>
    <h2>Talk to the desk</h2>
    <p class="lead">Send your requirement, LOI or offer. It comes straight to our inbox and we reply within one working day.</p>
-   <form action="https://formsubmit.co/info@bombayglobaltrade.com" method="POST">
-    <input type="hidden" name="_subject" value="New enquiry from bombayglobaltrade.com">
-    <input type="hidden" name="_template" value="table">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+   <form id="enq" onsubmit="return sendEnq(event,'mail')">
     <div><label for="n">Name</label><input id="n" name="name" required></div>
     <div><label for="c">Company</label><input id="c" name="company"></div>
     <div><label for="e">Email</label><input id="e" type="email" name="email" required></div>
@@ -237,9 +234,23 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
       <option>Edible oils</option><option>IV fluids</option><option>Trade finance / LC</option><option>Counterparty Check</option><option>Other</option>
      </select></div>
     <div class="full"><label for="m">Requirement (product, quantity, Incoterm, destination, payment terms)</label><textarea id="m" name="message" required></textarea></div>
-    <div class="full"><button class="btn gold" type="submit">Send enquiry</button>
-     <p class="small" style="margin-top:8px">Prefer email? <a href="mailto:info@bombayglobaltrade.com?subject=Enquiry%20-%20Bombay%20Global%20Trade">Write to info@bombayglobaltrade.com</a>. We use your details only to respond to this enquiry.</p></div>
+    <div class="full btns" style="margin-top:4px"><button class="btn gold" type="submit">Send by email</button>
+     <button class="btn line" type="button" onclick="sendEnq(event,'wa')">Send on WhatsApp</button></div>
+    <p class="small full">Your email or WhatsApp app opens with the enquiry ready to send to info@bombayglobaltrade.com. We use your details only to respond to this enquiry.</p>
    </form>
+   <script>
+   function sendEnq(ev,via){
+    ev.preventDefault();
+    var f=document.getElementById('enq');
+    if(!f.reportValidity()) return false;
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var subj='Enquiry: '+v('topic')+' - '+v('n')+(v('c')?' ('+v('c')+')':'');
+    var body='Name: '+v('n')+'\nCompany: '+v('c')+'\nEmail: '+v('e')+'\nPhone/WhatsApp: '+v('p')+'\nEnquiry about: '+v('topic')+'\n\nRequirement:\n'+v('m')+'\n\n(Sent from bombayglobaltrade.com)';
+    if(via==='wa'){ window.open('https://wa.me/919833042011?text='+encodeURIComponent(subj+'\n\n'+body),'_blank'); }
+    else { window.location.href='mailto:info@bombayglobaltrade.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body); }
+    return false;
+   }
+   </script>
   </div>
   <div>
    <ul class="facts" style="margin-top:58px">
