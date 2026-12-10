@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1180" width="1000" height="1180">
+<g transform="translate(100,0)">
+  <defs>
+    <linearGradient id="ring" x1="0.15" y1="0.9" x2="0.9" y2="0.1">
+      <stop offset="0" stop-color="#173a57"/>
+      <stop offset="0.55" stop-color="#1d5470"/>
+      <stop offset="1" stop-color="#2a9c97"/>
+    </linearGradient>
+    <radialGradient id="globe" cx="0.45" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#f4f7f9"/>
+      <stop offset="1" stop-color="#d6dfe6"/>
+    </radialGradient>
+    <linearGradient id="swoosh" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#173a57"/>
+      <stop offset="0.45" stop-color="#21707f"/>
+      <stop offset="1" stop-color="#36b0a6"/>
+    </linearGradient>
+    <linearGradient id="sail" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb6ab"/>
+      <stop offset="1" stop-color="#1f7f86"/>
+    </linearGradient>
+    <clipPath id="inside"><circle cx="400" cy="400" r="318"/></clipPath>
+    <mask id="arches">
+      <rect width="800" height="800" fill="#fff"/>
+      <!-- central arch -->
+      <path d="M352 560 V420 Q356 366 400 340 Q444 366 448 420 V560 Z" fill="#000"/>
+      <!-- side arches -->
+      <path d="M268 560 V470 Q268 440 288 432 Q308 440 308 470 V560 Z" fill="#000"/>
+      <path d="M492 560 V470 Q492 440 512 432 Q532 440 532 470 V560 Z" fill="#000"/>
+      <!-- small windows -->
+      <rect x="276" y="372" width="24" height="34" rx="12" fill="#000"/>
+      <rect x="500" y="372" width="24" height="34" rx="12" fill="#000"/>
+      <rect x="388" y="270" width="24" height="30" rx="12" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- globe -->
+  <circle cx="400" cy="400" r="318" fill="url(#globe)"/>
+  <g clip-path="url(#inside)" fill="none" stroke="#c3cfd9" stroke-width="3">
+    <ellipse cx="400" cy="400" rx="318" ry="110"/>
+    <ellipse cx="400" cy="400" rx="318" ry="220"/>
+    <line x1="82" y1="400" x2="718" y2="400"/>
+    <ellipse cx="400" cy="400" rx="110" ry="318"/>
+    <ellipse cx="400" cy="400" rx="220" ry="318"/>
+    <line x1="400" y1="82" x2="400" y2="718"/>
+  </g>
+
+  <!-- Gateway of India -->
+  <g fill="#173a57" mask="url(#arches)">
+    <!-- main body -->
+    <rect x="248" y="330" width="304" height="230"/>
+    <!-- central raised block -->
+    <rect x="330" y="250" width="140" height="90"/>
+    <!-- parapet band -->
+    <rect x="240" y="320" width="320" height="16"/>
+    <rect x="322" y="242" width="156" height="14"/>
+    <!-- side towers -->
+    <rect x="252" y="290" width="72" height="40"/>
+    <rect x="476" y="290" width="72" height="40"/>
+    <!-- turrets on side towers -->
+    <path d="M262 290 V258 Q272 236 282 258 V290 Z M270 238 h4 v-10 h-4 Z"/>
+    <path d="M294 290 V258 Q304 236 314 258 V290 Z M302 238 h4 v-10 h-4 Z"/>
+    <path d="M486 290 V258 Q496 236 506 258 V290 Z M494 238 h4 v-10 h-4 Z"/>
+    <path d="M518 290 V258 Q528 236 538 258 V290 Z M526 238 h4 v-10 h-4 Z"/>
+    <!-- turrets on centre -->
+    <path d="M334 242 V200 Q346 170 358 200 V242 Z M344 174 h4 v-12 h-4 Z"/>
+    <path d="M442 242 V200 Q454 170 466 200 V242 Z M452 174 h4 v-12 h-4 Z"/>
+    <path d="M378 242 V222 Q400 186 422 222 V242 Z"/>
+  </g>
+
+  <!-- waves -->
+  <g clip-path="url(#inside)">
+    <path d="M60 600 Q230 560 400 590 T760 570 V760 H60 Z" fill="#173a57"/>
+    <path d="M60 628 Q240 590 420 622 T760 600" fill="none" stroke="#3fb6ab" stroke-width="16" stroke-linecap="round"/>
+    <path d="M90 668 Q260 636 430 662 T760 646" fill="none" stroke="#e9f3f4" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  </g>
+
+  <!-- dhow -->
+  <g>
+    <path d="M470 560 L520 470 L520 560 Z" fill="url(#sail)"/>
+    <path d="M530 560 L585 440 L590 560 Z" fill="url(#sail)"/>
+    <path d="M600 560 L650 470 L652 560 Z" fill="url(#sail)"/>
+    <rect x="518" y="455" width="5" height="110" fill="#173a57"/>
+    <rect x="586" y="425" width="5" height="140" fill="#173a57"/>
+    <rect x="650" y="455" width="5" height="110" fill="#173a57"/>
+    <path d="M440 562 H710 L680 600 Q560 612 462 596 Z" fill="#173a57"/>
+  </g>
+
+  <!-- orbit swoosh -->
+  <path d="M64 548 C 260 610, 560 470, 770 150" fill="none" stroke="url(#swoosh)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M120 560 C 300 600, 560 480, 740 200" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- ring -->
+  <circle cx="400" cy="400" r="330" fill="none" stroke="url(#ring)" stroke-width="30"/>
+</g>
+<text x="500" y="935" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="800" font-size="150" fill="#173a57" letter-spacing="4">BOMBAY</text>
+<text x="500" y="1040" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="700" font-size="86" fill="#2a8f8f" letter-spacing="3">GLOBAL TRADE</text>
+<text x="500" y="1110" text-anchor="middle" font-family="Montserrat, sans-serif" font-weight="600" font-size="38" fill="#173a57" letter-spacing="6">GLOBAL REACH, LOCAL ROOTS</text>
+</svg>
