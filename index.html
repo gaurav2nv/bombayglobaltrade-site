@@ -6,7 +6,7 @@
 <title>Bombay Global Trade | Mumbai Import & Export House</title>
 <meta name="description" content="Bombay Global Trade is a Mumbai-based import and export house: fresh Indian agro produce, sulphur, edible oils, copper, IV fluids, and LC / trade finance advisory.">
 <meta property="og:title" content="Bombay Global Trade">
-<meta property="og:description" content="Local touch. International reach. Mumbai-based import and export house.">
+<meta property="og:description" content="Global reach. Local roots. Mumbai-based import and export house.">
 <meta property="og:image" content="https://bombayglobaltrade.com/img/hero-warehouse.jpg">
 <meta property="og:url" content="https://bombayglobaltrade.com">
 <link rel="canonical" href="https://bombayglobaltrade.com/">
@@ -22,7 +22,7 @@ img,video{display:block;max-width:100%}
 header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:700;font-size:17px}
-.brand img{height:44px;width:auto;mix-blend-mode:multiply}
+.brand img{height:54px;width:auto}
 .nav ul{display:flex;gap:22px;list-style:none;font-size:15px;align-items:center}
 .nav ul a{text-decoration:none;color:var(--muted)}
 .nav ul a:hover{color:var(--navy)}
@@ -75,6 +75,11 @@ h2{font-size:30px;color:var(--navy);margin-bottom:10px}
 .verify p,.verify ul{color:#d7e1ee}
 .verify ul{margin:14px 0 0 18px;font-size:15px}
 .verify .note{font-size:12px;color:#9fb0c6;margin-top:14px}
+.verify .price{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:22px}
+.verify .amt{font-size:30px;font-weight:700;color:#e9c46a;line-height:1.1}
+.verify .per{font-size:14px;color:#d7e1ee;margin:6px 0 18px}
+.vbtns{display:flex;flex-direction:column;gap:10px}
+.vbtns .btn{text-align:center}
 form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 form .full{grid-column:1/-1}
 input,select,textarea{width:100%;padding:11px 12px;border:1px solid #cdd4de;border-radius:6px;font:inherit;background:#fff}
@@ -103,7 +108,7 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
 
 <header>
  <div class="wrap nav">
-  <a class="brand" href="#top"><img src="img/logo.png" alt="Bombay Global Trade logo"></a>
+  <a class="brand" href="#top"><img src="img/logo-t.png" alt="Bombay Global Trade logo"></a>
   <ul>
    <li><a href="#verticals">What we trade</a></li>
    <li><a href="#ground">On the ground</a></li>
@@ -116,7 +121,7 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
 
 <div class="hero" id="top">
  <div class="wrap">
-  <div class="tag">Local touch. International reach.</div>
+  <div class="tag">Global reach. Local roots.</div>
   <h1>Physical commodity trade, run with banking discipline.</h1>
   <p>Bombay Global Trade is a Mumbai-based import and export house. We source, structure and settle cross-border trades across Asia, the Middle East and Africa, with clean documents and payment terms that protect both sides.</p>
   <div class="btns">
@@ -138,7 +143,7 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
 <section id="verticals">
  <div class="wrap">
   <h2>What we trade</h2>
-  <p class="lead">Five verticals, worked through verified manufacturers, refineries, packhouses and institutional buyers. No product leaves our desk without a counterparty check and a documented payment structure.</p>
+  <p class="lead">Six verticals, worked through verified manufacturers, refineries, packhouses and institutional buyers. No product leaves our desk without a counterparty check and a documented payment structure.</p>
   <div class="grid">
    <div class="card"><video src="img/chillies.mp4" poster="img/chillies.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Green chillies being inspected"></video><div class="body"><h3>Fresh Indian Agro Produce</h3><p>Green chillies, onions, pomegranates, vegetables and imported fruit, handled through cold stores at Vashi, Navi Mumbai.</p></div></div>
    <div class="card"><img src="img/copper-millberry.jpg" alt="Copper Millberry scrap" loading="lazy"><div class="body"><h3>Metals</h3><p>Copper cathodes and Millberry copper scrap, inspection-backed and shipped against documents.</p></div></div>
@@ -205,15 +210,23 @@ footer .legal{border-top:1px solid #1d3352;margin-top:24px;padding-top:16px;disp
   <div class="verify">
    <div>
     <h2>Counterparty Check</h2>
-    <p>Before you sign an NCNDA, pay an advance or open an LC, know who you are dealing with. We run the people, companies and identifiers in your deal documents against official sanctions lists, registries and court records.</p>
+    <p>Before you sign an NCNDA, pay an advance or open an LC, know who you are dealing with. We run the people, companies and identifiers in your deal documents against official sanctions lists, registries and Indian court records.</p>
     <ul>
      <li>Sanctions screening: OFAC, UN, UK and EU lists</li>
      <li>Name and identifier consistency across your LOI, FCO and SPA</li>
      <li>GSTIN, CIN, IEC and LEI checks, with sources and dates</li>
+     <li>Indian court records (eCourts) for Indian parties</li>
     </ul>
     <p class="note">Pre-transaction intelligence only. Not a statutory certificate, legal advice or a guarantee of bank or customs clearance.</p>
    </div>
-   <div><a class="btn gold" href="#contact" onclick="document.getElementById('topic').value='Counterparty Check'">Request a check</a></div>
+   <div class="price">
+    <div class="amt">From ₹2,999</div>
+    <div class="per">per counterparty · report within 24 working hours</div>
+    <div class="vbtns">
+     <a class="btn gold" href="#contact" onclick="document.getElementById('topic').value='Counterparty Check'">Request a check</a>
+     <a class="btn ghost" href="counterparty-check-sample.pdf" target="_blank" rel="noopener">See a sample report</a>
+    </div>
+   </div>
   </div>
  </div>
 </section>
